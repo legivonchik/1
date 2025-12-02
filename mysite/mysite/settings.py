@@ -37,7 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'board',  # ← ДОБАВЛЯЕМ ЭТУ СТРОЧКУ
+    'bboard',  # Изменили с 'board' на 'bboard'
 ]
 
 MIDDLEWARE = [

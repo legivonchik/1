@@ -1,0 +1,44 @@
+{% extends 'bboard/base.html' %}
+
+{% block title %}Добавление объявления{% endblock %}
+
+{% block content %}
+    <h2>Добавление объявления</h2>
+    <form method="post">
+        {% csrf_token %}
+
+        <div class="form-field">
+            {{ form.title.label_tag }}
+            {{ form.title }}
+            {% if form.title.errors %}
+                <div class="error">{{ form.title.errors }}</div>
+            {% endif %}
+        </div>
+
+        <div class="form-field">
+            {{ form.content.label_tag }}
+            {{ form.content }}
+            {% if form.content.errors %}
+                <div class="error">{{ form.content.errors }}</div>
+            {% endif %}
+        </div>
+
+        <div class="form-field">
+            {{ form.price.label_tag }}
+            {{ form.price }}
+            {% if form.price.errors %}
+                <div class="error">{{ form.price.errors }}</div>
+            {% endif %}
+        </div>
+
+        <div class="form-field">
+            {{ form.rubric.label_tag }}
+            {{ form.rubric }}
+            {% if form.rubric.errors %}
+                <div class="error">{{ form.rubric.errors }}</div>
+            {% endif %}
+        </div>
+
+        <button type="submit">Добавить</button>
+    </form>
+{% endblock %}
